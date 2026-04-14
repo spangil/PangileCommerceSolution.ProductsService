@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PangileCommerce.BusinessLogicLayer/PangileCommerce.BusinessLogicLayer.csproj" />
+  <Project Path="PangileCommerce.DataAccessLayer/PangileCommerce.DataAccessLayer.csproj" />
+  <Project Path="ProductsMicroService.API/ProductsMicroService.API.csproj" />
+</Solution>
